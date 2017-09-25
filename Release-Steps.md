@@ -1,5 +1,5 @@
 1. Merge changelogs
-2. Generate distribution
-3. Bump version
-4. Git tag from Github
-4. npm publish
+2. Bump version in `package.json`
+3. Generate distribution 
+4. Create release in GitHub
+5. checkout tag locally and run `npm publish`
